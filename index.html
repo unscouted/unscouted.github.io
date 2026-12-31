@@ -128,7 +128,32 @@ legend{font-weight:600;padding:0;margin-bottom:4px}
 </style>
 </head>
 <body>
+<div id="intro" style="position:fixed;inset:0;
+background:black;z-index:99999;
+display:flex;align-items:center;justify-content:center;">
 
+  <video id="acVideo" playsinline
+    style="width:100%;height:100%;object-fit:contain"
+    onended="document.getElementById('intro').remove()"
+    onerror="document.getElementById('intro').remove()">
+    <source src="/index.html%20(4).mp4" type="video/mp4">
+  </video>
+
+  <button onclick="document.getElementById('acVideo').play();
+    this.remove()"
+    style="position:absolute;background:#bfff00;
+    color:black;padding:16px 35px;border:none;
+    border-radius:30px;font-size:20px;cursor:pointer;">
+    TAP TO START
+  </button>
+
+  <button onclick="document.getElementById('acVideo').pause();
+    document.getElementById('intro').remove()"
+    style="position:absolute;bottom:20px;right:20px;
+    background:black;color:white;cursor:pointer;">
+    Skip Intro »
+  </button>
+</div>
 <header><div class="wrap">
 <h1>Unscouted</h1>
 <p>Unknown today. Unforgettable tomorrow.</p>

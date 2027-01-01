@@ -1,0 +1,16 @@
+{
+  "name": "UNSCOUTED 27",
+  "short_name": "UNSCOUTED 27",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#000000",
+  "theme_color": "#BFFF00",
+  "icons": [
+    {
+      "src": "/Lime%20green%20winged%20U%20app%20icon.png",
+      "type": "image/png",
+      "sizes": "any"
+    }
+  ]
+}
